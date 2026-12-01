@@ -1,0 +1,13 @@
+# Local icon experiments superseded by Blueicons.
+/assets/
+
+# Keep the example notes and theme, but omit local Obsidian state.
+/SCHALE Field Office/.obsidian/*
+!/SCHALE Field Office/.obsidian/app.json
+!/SCHALE Field Office/.obsidian/appearance.json
+!/SCHALE Field Office/.obsidian/themes/
+/SCHALE Field Office/.obsidian/themes/*
+!/SCHALE Field Office/.obsidian/themes/Blue Archive/
+/SCHALE Field Office/.trash/
+/SCHALE Field Office/2026-11-30.md
+/SCHALE Field Office/Untitled.base

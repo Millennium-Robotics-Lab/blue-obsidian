@@ -1,0 +1,14 @@
+{
+	"nodes":[
+		{"id":"a","type":"file","file":"Field briefing.md","x":0,"y":150,"width":320,"height":230},
+		{"id":"b","type":"file","file":"Students/Shiroko.md","x":390,"y":0,"width":320,"height":230},
+		{"id":"c","type":"file","file":"Students/Aris.md","x":390,"y":300,"width":320,"height":230},
+		{"id":"d","type":"file","file":"Bench test.md","x":790,"y":150,"width":320,"height":230}
+	],
+	"edges":[
+		{"id":"ab","fromNode":"a","toNode":"b","fromSide":"right","toSide":"left","label":"observe"},
+		{"id":"ac","fromNode":"a","toNode":"c","fromSide":"right","toSide":"left","label":"play back"},
+		{"id":"bd","fromNode":"b","toNode":"d","fromSide":"right","toSide":"left","label":"compare"},
+		{"id":"cd","fromNode":"c","toNode":"d","fromSide":"right","toSide":"left","label":"compare"}
+	]
+}

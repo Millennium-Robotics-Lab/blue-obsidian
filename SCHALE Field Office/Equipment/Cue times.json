@@ -1,0 +1,12 @@
+[
+  {
+    "cue": "Ready",
+    "start": 0,
+    "hz": 660
+  },
+  {
+    "cue": "Depart",
+    "start": 0.5,
+    "hz": 880
+  }
+]

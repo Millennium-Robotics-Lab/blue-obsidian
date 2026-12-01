@@ -1,0 +1,3 @@
+Ready    0.00 s   660 Hz
+Depart   0.50 s   880 Hz
+PCM      signed 16-bit little-endian, mono, 22050 Hz

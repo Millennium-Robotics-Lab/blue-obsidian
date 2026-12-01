@@ -1,0 +1,25 @@
+filters:
+  and:
+    - file.inFolder("Students")
+    - file.ext == "md"
+views:
+  - type: cards
+    name: By school
+    groupBy:
+      property: school
+      direction: ASC
+    order:
+      - file.name
+      - club
+      - assignment
+    image: note.cover
+    imageFit: contain
+    imageAspectRatio: 1.3
+    cardSize: 240
+  - type: table
+    name: Duty table
+    order:
+      - file.name
+      - school
+      - assignment
+      - aliases
