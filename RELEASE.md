@@ -4,7 +4,7 @@
 
 Blue Archive brings the Kivotos skyline and the game’s formation controls to Obsidian. The ribbon, file explorer, and quick switcher work offline in ordinary vaults. Light mode uses white pages and sky-blue accents. Dark mode uses navy buttons and a night skyline.
 
-The example vault includes a playable signal test, a student directory, and a field briefing with Shiroko. Install Style Settings to switch academy colors or adjust the page width.
+The example vault shows a recording project using standard Markdown, callouts, a Bases test log, a Canvas board, and a playable audio clip. Install Style Settings to switch academy colors or adjust the page width.
 
 ## Directory submission
 

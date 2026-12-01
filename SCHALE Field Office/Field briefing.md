@@ -1,27 +1,19 @@
-> [!dispatch|shiroko] The second chime
-> The platform chime plays twice. The train only leaves once. Shiroko has the timings. Aris is ready for playback.
->
-> [[Bench test|Start bench test]]
+The platform chime has two cues. Before the next recording session, check that listeners can distinguish the second cue from an echo.
 
-> [!operations] Operations
-> - [[Student directory.base|Student directory]]
-> - [[Signal route.canvas|Signal board]]
+## Listening test
 
-> [!momotalk] Station platform · 07:38
-> > [!student|shiroko] Shiroko
-> > Sensei, I timed the second chime. Same pitch. Exactly half a second later.
->
-> > [!sensei] Sensei
-> > Good catch. Let’s listen to the recording before we reset anything.
+> [!note] What to listen for
+> The first cue is 660 Hz. The second starts half a second later at 880 Hz. An echo would repeat the first pitch.
 
-## Morning assignment
+- [x] Export the reference clip.
+- [ ] Compare the platform recording with the [[Bench test#Reference signal|reference clip]].
+- [ ] Record the result in [[Playback check]].
 
-> [!mission]+ Check the departure signal
-> - [x] Assign the listening team
-> - [ ] Compare the cue with the [[Bench test#Reference signal|reference signal]]
-> - [ ] Trace the handoff on the [[Signal route.canvas|signal board]]
+## Test materials
 
-> [!schale]- Theme controls and shortcuts
-> Open **Settings → Style Settings → Blue Archive** to try the academy colors, grid paper, compact explorer, and line width. [[Bench test]] uses its own wide layout. Try the slider on this briefing.
->
-> Use **Ctrl+O** to find a note and **Ctrl+P** to find a command. Use the arrow keys to move the selection. Open **Graph view** to see how the four notes connect. Switch **Settings → Appearance → Base color scheme** to compare the night palette.
+| File | Use |
+| --- | --- |
+| [[Cue sheet.pdf]] | Take the timing reference to the platform. |
+| [[Signal trace.mp4]] | Compare the visible pulses with the audio. |
+
+Open the [[Test log.base|test log]] for the status of each check. The [[Signal route.canvas|signal route]] shows how the recording and playback checks fit together.

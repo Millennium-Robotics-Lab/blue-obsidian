@@ -1,0 +1,20 @@
+filters:
+  and:
+    - file.inFolder("Checks")
+    - file.ext == "md"
+views:
+  - type: cards
+    name: By stage
+    groupBy:
+      property: stage
+      direction: ASC
+    order:
+      - file.name
+      - status
+    cardSize: 240
+  - type: table
+    name: Checklist
+    order:
+      - file.name
+      - stage
+      - status

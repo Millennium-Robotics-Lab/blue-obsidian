@@ -1,5 +1,4 @@
 ---
-cssclasses: [ba-wide, ba-roster]
 tags: [equipment, signal-team]
 ---
 ## Reference signal
@@ -10,10 +9,10 @@ Listen for two distinct notes. The second begins half a second after the first.
 
 ![[Reference chime.wav]]
 
-| Cue | Start | Frequency | Operator |
-| --- | ---: | ---: | --- |
-| Ready | 0.00 s | 660 Hz | [[Aris]] |
-| Depart | 0.50 s | 880 Hz | [[Shiroko]] |
+| Cue | Start | Frequency |
+| --- | ---: | ---: |
+| Ready | 0.00 s | 660 Hz |
+| Depart | 0.50 s | 880 Hz |
 
 ## Decoder
 

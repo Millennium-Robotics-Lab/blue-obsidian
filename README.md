@@ -1,8 +1,8 @@
 # Blue Archive
 
-A fan-made Obsidian theme for a Kivotos field notebook. Light mode pairs white note pages with navy type and sky-blue navigation. Cyan marks the active tab and section headings.
+A fan-made Obsidian theme for everyday notes, projects, and research. Light mode pairs white note pages with navy type and sky-blue navigation. Cyan marks the active tab and section headings.
 
-![Obsidian showing a plain meeting note with the formation-style ribbon and Kivotos file explorer](previews/workspace-light.png)
+![Obsidian showing an audio test note with the formation-style ribbon and Kivotos file explorer](previews/workspace-light.png)
 
 [Dark workspace](previews/workspace-dark.png) · [Field briefing](previews/light.png) · [Open the example vault](SCHALE%20Field%20Office/)
 
@@ -22,7 +22,7 @@ The Files pane shows Kivotos at up to 22% opacity. Light mode uses the day scene
 4. Select **Blue Archive** in **Settings → Appearance → Themes**.
 5. Choose **Light** or **Dark** under **Base color scheme**.
 
-To explore the theme separately, choose **Open folder as vault** and select **SCHALE Field Office**. Start with **Field briefing**. Four notes connect a two-student roster, a Canvas board, and a playable signal test. The vault includes the theme. To use its optional controls, install **Style Settings** by mgmeyers from Community plugins.
+To explore the theme separately, choose **Open folder as vault** and select **SCHALE Field Office**. Start with **Field briefing**. Four ordinary notes connect a recording checklist, a Bases test log, a Canvas board, and a playable reference clip. The vault includes the theme. To use its optional controls, install **Style Settings** by mgmeyers from Community plugins.
 
 ## Customize the workspace
 
@@ -35,24 +35,11 @@ The theme works on its own. If you use the **Style Settings** community plugin, 
 | Readable line width | Set the note width from 32 to 72 rem when Obsidian’s readable line length is enabled. |
 | Compact file explorer | Reduce the spacing between files and folders. |
 
-## Dispatch and motion
+## Notes and callouts
 
-Use a dispatch for a mission entry point. Its link opens an ordinary note. Operations links can open notes, Bases, or Canvas boards.
+Headings, properties, links, tables, code blocks, and checklists pick up the theme automatically. Standard Obsidian callouts use their native icons, colors, and fold controls. The example notes also work with Obsidian’s default theme.
 
-```markdown
-> [!dispatch|shiroko] The second chime
-> Shiroko has the timings. Aris is ready for playback.
->
-> [[Bench test|Start bench test]]
-
-> [!operations] Operations
-> - [[Student directory.base|Student directory]]
-> - [[Signal route.canvas|Signal board]]
-```
-
-Shiroko also appears on the new-tab screen. Menus and in-app dialogs enter over 180 ms. Action buttons compress on press. The theme respects the system’s reduced-motion preference.
-
-The character artwork is from Blue Archive and is included locally for offline use. Asset sources are [Shiroko’s portrait](https://schaledb.com/images/student/portrait/10010.webp), [Shiroko’s card](https://schaledb.com/images/student/collection/10010.webp), and [Aris’s card](https://schaledb.com/images/student/collection/10015.webp).
+Menus and dialogs enter over 180 ms. Action buttons respond to presses. The theme respects the system’s reduced-motion preference.
 
 ## Bases and keyboard navigation
 
@@ -72,20 +59,9 @@ cssclasses: [ba-roster, ba-wide]
 ---
 ```
 
-Use `[!mission]` for checklists and `[!schale]` for references. Obsidian’s usual fold markers work with both. Nest student and Sensei replies inside a MomoTalk callout to display a conversation.
-
-```markdown
-> [!momotalk] MomoTalk
-> > [!student] Shiroko
-> > Sensei, are you free after lessons?
->
-> > [!sensei] Sensei
-> > See you at the station.
-```
-
 ## Verification
 
-The workspace screenshots show an ordinary note in Obsidian 1.15.1. The field briefing screenshots show the example vault’s custom callouts. Desktop checks covered the ribbon, file icons, folder expansion, grouped cards, table headings, syntax highlighting, and keyboard selection in the quick switcher and command palette. The briefing also opened at a 390-pixel desktop viewport. Native mobile behavior remains unverified.
+The workspace screenshots show an ordinary note in Obsidian 1.15.1. The field briefing screenshots show a standard note callout, tasks, links, and a table. Desktop checks covered the ribbon, file icons, folder expansion, grouped cards, table headings, syntax highlighting, and keyboard selection in the quick switcher and command palette. The briefing also opened at a 390-pixel desktop viewport. Native mobile behavior remains unverified.
 
 ## License and artwork
 
