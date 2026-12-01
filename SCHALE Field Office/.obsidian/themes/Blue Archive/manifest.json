@@ -1,7 +1,6 @@
 {
   "name": "Blue Archive",
-  "version": "2.1.0",
+  "version": "3.0.0",
   "minAppVersion": "1.15.0",
-  "author": "Blue Obsidian",
-  "modes": ["light", "dark"]
+  "author": "Blue Obsidian"
 }

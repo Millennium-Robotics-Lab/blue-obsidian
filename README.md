@@ -6,7 +6,7 @@ A fan-made theme for your existing vault. Kivotos appears behind the file explor
 
 | Light | Dark |
 | --- | --- |
-| [![Listening test note in light mode](previews/light.png)](previews/light.png) | [![The same note in dark mode](previews/dark.png)](previews/dark.png) |
+| [![Blue Archive 3.0.0 light mode with Daylight Frosted chrome, dossier properties, and Kivotos skyline](previews/light.png)](previews/light.png) | [![Blue Archive 3.0.0 dark mode with 3D Bases cards, compact toolbar, and Kivotos night skyline](previews/dark.png)](previews/dark.png) |
 
 ## Install
 
@@ -19,7 +19,7 @@ A fan-made theme for your existing vault. Kivotos appears behind the file explor
 
 Download **Source code (zip)** from the [latest release](https://github.com/Millennium-Robotics-Lab/blue-obsidian/releases/latest) and extract it. In Obsidian, choose **Open folder as vault** and select **SCHALE Field Office**. The theme is already installed there.
 
-Start with **Field briefing** for a checklist, a standard note callout, and linked test materials. **Bench test** includes an audio clip and a waveform. **Test log** groups the checks in Bases, and **Signal route** connects them on a Canvas. [Browse the example files](SCHALE%20Field%20Office/)
+Start with **Field briefing** for a checklist, a standard note callout, and linked test materials. **Bench test** includes an audio clip and a waveform. **Test log** groups the checks in Bases, and **Signal route** connects them on a Canvas. Try **Mission dossier**, **Operations desk**, and **Schale lobby** to preview the opt-in `ba-dossier`, `ba-nav-cards`, and `ba-lobby` layouts and `[!schale]` / `[!momotalk]` callouts. [Browse the example files](SCHALE%20Field%20Office/)
 
 ## Window and icons
 
@@ -35,20 +35,23 @@ The theme works on its own. If you use the **Style Settings** community plugin, 
 
 | Control | Effect |
 | --- | --- |
-| Academy colors | Choose SCHALE blue, Abydos teal, Gehenna red, or Trinity gold for links, section markers, tags, and file selection. The vault switcher shows the selected academy’s insignia. |
-| Grid paper | Add a dot grid to Markdown views. |
+| Academy colors | Choose from 9 academies: SCHALE, Millennium, Abydos, Gehenna, Trinity, Hyakkiyako, Shanhaijing, Red Winter, or Arius. Updates links, section markers, tags, file selection, and the vault switcher insignia. |
+| Light chrome style | Switch Light mode window chrome between **Navy Command Frame** and in-game **Daylight Frosted Bar**. |
+| Note surface pattern | Choose **Clean paper**, **Dot grid**, or **Shittim crystal facets** behind Markdown notes. |
+| Kivotos sidebar scenery | Set the file explorer skyline to **Default**, **Subtle**, or **Hidden**. |
+| Minimal properties box | Hide the spiral-notebook dossier trim on note Properties. |
 | Readable line width | Set the note width from 32 to 72 rem when Obsidian’s readable line length is enabled. |
 | Compact file explorer | Fit more rows in the file explorer while keeping filenames at their usual size. |
 
 ## Notes and callouts
 
-Headings, properties, links, tables, code blocks, and checklists pick up the theme automatically. Standard Obsidian callouts use their native icons, colors, and fold controls. The example notes also work with Obsidian’s default theme.
+Headings (`H1`–`H4`), dossier properties, warm yellow `==highlights==`, tactile `<kbd>` keycaps, speech-bubble blockquotes, tables, code blocks, and rounded-square checklists pick up the theme automatically. Standard Obsidian callouts use tuned light/dark contrast palettes, `[!tip]` displays a skewed cyan `Tips` pill badge, and optional `[!momotalk]`, `[!schale]`, and `[!banner]` callouts are included.
 
-Menus and dialogs enter over 180 ms. Action buttons respond to presses. The theme respects the system’s reduced-motion preference.
+Modals use crystal-faceted headers with a yellow title underline and a 3-tier skewed button system. Menus and dialogs enter over 180 ms. Action buttons respond to presses. The theme respects the system’s reduced-motion preference.
 
-## Bases and keyboard navigation
+## Bases, Canvas, and keyboard navigation
 
-Grouped card views mark each group name with the academy accent. Table views use heavier column labels and a focus outline for the active cell. The quick switcher and command palette mark the keyboard selection with a vertical line.
+Grouped card views use slanted navy group banners, 3D roster-style cards with crystal-faceted cover backdrops, and styled toolbar pills. Table views use heavier column labels and a focus outline for the active cell. Canvas nodes map colors 1–6 to Blue Archive tactical attribute tones. The quick switcher and command palette mark keyboard selection with a vertical line.
 
 ## File explorer
 
@@ -56,7 +59,16 @@ Folders use the Blueicons folder symbol. Obsidian’s disclosure arrow shows whe
 
 ## Format a note
 
-Add `ba-roster` to the note’s `cssclasses` property for a full-width directory table in Reading view. Add `ba-wide` for a wider note. The classes also work together.
+Add any of the built-in opt-in classes to a note’s `cssclasses` property:
+
+| Class | Effect |
+| --- | --- |
+| `ba-roster` | Full-width directory table in Reading view. |
+| `ba-wide` | Wider note column (`68rem`). |
+| `ba-nav-cards` | Turns bullet link lists into angled parallelogram navigation cards. |
+| `ba-dossier` | Renders `H2` headings as slanted navy dossier section banners. |
+| `ba-lobby` | Styles a `> [!ba-lobby]` callout as a crystal-faceted vault dashboard. |
+| `ba-clean-page` | Hides the inline title and Properties box in Reading view. |
 
 ```yaml
 ---
@@ -66,7 +78,7 @@ cssclasses: [ba-roster, ba-wide]
 
 ## Verification
 
-The workspace screenshots show an ordinary note in Obsidian 1.15.1. The field briefing screenshots show a standard note callout, tasks, links, and a table. Desktop checks covered the ribbon, file icons, folder expansion, grouped cards, table headings, syntax highlighting, and keyboard selection in the quick switcher and command palette. The briefing also opened at a 390-pixel desktop viewport. Native mobile behavior remains unverified.
+The previews show Blue Archive 3.0.0 running in Obsidian 1.15.1 in Light mode (Daylight Frosted chrome, dossier Properties, dot-grid surface, and daytime Kivotos skyline) and Dark mode (3D Bases cards, compact responsive Bases toolbar, and night skyline). Desktop checks covered the ribbon, file icons, folder expansion, empty-tab crest legibility in light and dark modes, palette search icon spacing and Daylight contrast, Bases toolbar alignment across narrow and wide panes, grouped cards, table headings, syntax highlighting, and keyboard selection in the quick switcher and command palette. Native mobile behavior remains unverified.
 
 ## License and artwork
 

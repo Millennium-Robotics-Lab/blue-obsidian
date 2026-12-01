@@ -4,7 +4,7 @@ Blue Archive is an unofficial fan theme. The game artwork belongs to Nexon Games
 
 | Artwork | Where it appears | Source |
 | --- | --- | --- |
-| UI glyphs and academy emblems | Ribbon, explorer, menus, callouts, and vault switcher | [Blueicons](https://github.com/Millennium-Robotics-Lab/blueicons) and its [pinned game asset source](https://github.com/benx1n/BAAssetBundlesJP-Assets/tree/2f55f4646d1d8deee083d75267cc6b439a9a0a3a/uis) |
+| UI glyphs and 9 academy emblems (SCHALE, Millennium, Abydos, Gehenna, Trinity, Hyakkiyako, Shanhaijing, Red Winter, Arius) | Ribbon, explorer, menus, callouts, empty tab, and vault switcher | [Blueicons](https://github.com/Millennium-Robotics-Lab/blueicons) and its [pinned game asset source](https://github.com/benx1n/BAAssetBundlesJP-Assets/tree/2f55f4646d1d8deee083d75267cc6b439a9a0a3a/uis) |
 | 30-color paint set | Appearance in Settings | [Blueicons item artwork](https://github.com/Millennium-Robotics-Lab/blueicons/blob/main/icons/item-art/30-color-paint-set-5022.webp) |
 | Kivotos in daylight | Light sidebar | [BlueX image](https://github.com/Millennium-Robotics-Lab/bluex/blob/main/assets/kivotos.webp) |
 | Kivotos at night | Dark sidebar | Supplied image `BA Kivotos (AI).png`. Creator and distribution terms unconfirmed. |
