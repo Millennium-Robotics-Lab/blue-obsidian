@@ -16,7 +16,7 @@ The Files pane shows Kivotos at up to 22% opacity. Light mode uses the day scene
 
 ## Install
 
-1. Use Obsidian 1.15.0 or later.
+1. With Obsidian 1.15.0 or later, download the two files from the [latest GitHub release](https://github.com/Millennium-Robotics-Lab/blue-obsidian/releases/latest).
 2. Create `.obsidian/themes/Blue Archive/` inside your vault.
 3. Copy the release attachments `manifest.json` and `theme.css` into that folder.
 4. Select **Blue Archive** in **Settings → Appearance → Themes**.

@@ -17,6 +17,6 @@ The example vault shows a recording project using standard Markdown, callouts, a
 | Supported modes | Light and Dark |
 | Minimum Obsidian version | `1.15.0` |
 
-Before making the repository public, confirm the proposed code license and permission to distribute the artwork. The supplied night illustration also needs a confirmed source or an approved replacement. [Artwork credits](ARTWORK.md)
+The [GitHub release](https://github.com/Millennium-Robotics-Lab/blue-obsidian/releases/tag/2.0.0) contains both installable files. Asset provenance is recorded in the [artwork credits](ARTWORK.md).
 
-Push the reviewed source to its public GitHub repository. Create the release with the tag and attachments above. Then select **Themes → New theme** in the Obsidian Community directory. Use the public repository URL and choose its maintainer in the Owner field. [Obsidian submission guide](https://docs.obsidian.md/themes/app-themes/submit-theme)
+To submit the listing, select **Themes → New theme** in the Obsidian Community directory. Use the [theme repository](https://github.com/Millennium-Robotics-Lab/blue-obsidian) and the screenshot path and modes above. [Obsidian submission guide](https://docs.obsidian.md/themes/app-themes/submit-theme)
