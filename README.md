@@ -1,10 +1,25 @@
-# Blue Archive
+# Blue Archive for Obsidian
 
-A fan-made Obsidian theme for everyday notes, projects, and research. Light mode pairs white note pages with navy type and sky-blue navigation. Cyan marks the active tab and section headings.
+A fan-made theme for your existing vault. Kivotos appears behind the file explorer, game icons mark commands and file types, and the ribbon uses angled formation buttons. Light mode pairs white pages with sky blue. Dark mode uses navy controls and a night skyline.
 
-![Obsidian showing an audio test note with the formation-style ribbon and Kivotos file explorer](previews/workspace-light.png)
+**[Download Blue Archive 2.0.0](https://github.com/Millennium-Robotics-Lab/blue-obsidian/releases/tag/2.0.0)** · Requires Obsidian 1.15.0 or later. Installation is currently through GitHub. The Obsidian Community Themes submission is pending sign-in.
 
-[Dark workspace](previews/workspace-dark.png) · [Field briefing](previews/light.png) · [Open the example vault](SCHALE%20Field%20Office/)
+| Light | Dark |
+| --- | --- |
+| [![Listening test note in light mode](previews/light.png)](previews/light.png) | [![The same note in dark mode](previews/dark.png)](previews/dark.png) |
+
+## Install
+
+1. Download [manifest.json](https://github.com/Millennium-Robotics-Lab/blue-obsidian/releases/download/2.0.0/manifest.json) and [theme.css](https://github.com/Millennium-Robotics-Lab/blue-obsidian/releases/download/2.0.0/theme.css).
+2. Place both files in `.obsidian/themes/Blue Archive/` inside your vault.
+3. Select **Blue Archive** in **Settings → Appearance → Themes**.
+4. Choose **Light** or **Dark** under **Base color scheme**.
+
+## Try the example vault
+
+[Download the example vault with the source ZIP](https://github.com/Millennium-Robotics-Lab/blue-obsidian/archive/refs/tags/2.0.0.zip) and extract it. In Obsidian, choose **Open folder as vault** and select **SCHALE Field Office**. The theme is already installed there.
+
+Start with **Field briefing** for a checklist, a standard note callout, and linked test materials. **Bench test** includes an audio clip and a waveform. **Test log** groups the checks in Bases, and **Signal route** connects them on a Canvas. [Browse the example files](SCHALE%20Field%20Office/)
 
 ## Window and icons
 
@@ -13,16 +28,6 @@ The ribbon uses angled formation buttons that lift on hover and depress on click
 The theme maps 153 Obsidian icon identifiers to 61 game UI glyphs from [Blueicons](https://millennium-robotics-lab.github.io/blueicons/). Search uses the game magnifier. Templates use the Starting Skill cards. Bookmarks use the Café Presets star. Single-color symbols follow the control color in both modes. Commands without a matching game glyph keep their registered symbol.
 
 The Files pane shows Kivotos at up to 22% opacity. Light mode uses the day scene from [BlueX](https://github.com/Millennium-Robotics-Lab/bluex/tree/main/assets). Dark mode uses the supplied night scene, `BA Kivotos (AI).png`. All theme artwork is embedded in `theme.css` for offline use. Blue Archive artwork belongs to NEXON Games and the respective rights holders.
-
-## Install
-
-1. With Obsidian 1.15.0 or later, download the two files from the [latest GitHub release](https://github.com/Millennium-Robotics-Lab/blue-obsidian/releases/latest).
-2. Create `.obsidian/themes/Blue Archive/` inside your vault.
-3. Copy the release attachments `manifest.json` and `theme.css` into that folder.
-4. Select **Blue Archive** in **Settings → Appearance → Themes**.
-5. Choose **Light** or **Dark** under **Base color scheme**.
-
-To explore the theme separately, choose **Open folder as vault** and select **SCHALE Field Office**. Start with **Field briefing**. Four ordinary notes connect a recording checklist, a Bases test log, a Canvas board, and a playable reference clip. The vault includes the theme. To use its optional controls, install **Style Settings** by mgmeyers from Community plugins.
 
 ## Customize the workspace
 
