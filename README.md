@@ -2,7 +2,7 @@
 
 A fan-made theme for your existing vault. Kivotos appears behind the file explorer, game icons mark commands and file types, and the ribbon uses angled formation buttons. Light mode pairs white pages with sky blue. Dark mode uses navy controls and a night skyline.
 
-**[Download Blue Archive](https://github.com/Millennium-Robotics-Lab/blue-obsidian/releases/latest)** · Requires Obsidian 1.15.0 or later. Manual installation is available through GitHub.
+**[Download Blue Archive](https://github.com/Millennium-Robotics-Lab/blue-obsidian/releases/latest)** · Obsidian 1.15.0 or later is recommended. Manual installation is available through GitHub.
 
 | Light | Dark |
 | --- | --- |
